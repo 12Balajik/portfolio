@@ -1,0 +1,59 @@
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3030
+
+ ✓ Starting...
+ ✓ Ready in 2.6s
+ ○ Compiling / ...
+ ✓ Compiled / in 12s (2400 modules)
+ GET / 200 in 57ms
+ ✓ Compiled in 2.8s (1212 modules)
+ ✓ Compiled in 901ms (1212 modules)
+ ✓ Compiled in 759ms (1212 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename 'C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\cache\webpack\client-development\2.pack.gz_' -> 'C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\cache\webpack\client-development\2.pack.gz'
+ ✓ Compiled in 728ms (1212 modules)
+ ✓ Compiled in 553ms (1212 modules)
+ ✓ Compiled in 616ms (1212 modules)
+ ✓ Compiled in 457ms (1212 modules)
+ ✓ Compiled in 475ms (1212 modules)
+ ✓ Compiled in 488ms (1212 modules)
+ ✓ Compiled in 579ms (1212 modules)
+ ✓ Compiled in 729ms (1212 modules)
+ ✓ Compiled in 452ms (1212 modules)
+ ✓ Compiled in 547ms (1212 modules)
+ ✓ Compiled in 650ms (1212 modules)
+ ✓ Compiled in 792ms (1212 modules)
+ ✓ Compiled in 413ms (1212 modules)
+ ✓ Compiled in 509ms (1213 modules)
+ ○ Compiling / ...
+ ✓ Compiled / in 677ms (1193 modules)
+ GET / 200 in 1064ms
+ ✓ Compiled in 1184ms (1213 modules)
+ ✓ Compiled in 535ms (1213 modules)
+ ✓ Compiled in 530ms (1213 modules)
+ ✓ Compiled in 592ms (1213 modules)
+ ✓ Compiled in 707ms (1213 modules)
+ ✓ Compiled in 490ms (1213 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: EPERM: operation not permitted, rename 'C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\cache\webpack\client-development\0.pack.gz_' -> 'C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\cache\webpack\client-development\0.pack.gz'
+ ✓ Compiled in 526ms (1213 modules)
+ ✓ Compiled in 527ms (1213 modules)
+ ✓ Compiled in 556ms (1213 modules)
+ ✓ Compiled in 449ms (1213 modules)
+ ✓ Compiled in 592ms (1213 modules)
+ ✓ Compiled in 968ms (1213 modules)
+ ✓ Compiled in 1208ms (1213 modules)
+ ✓ Compiled in 745ms (1213 modules)
+ ✓ Compiled in 859ms (1213 modules)
+ ✓ Compiled in 1437ms (1213 modules)
+ ✓ Compiled in 842ms (1214 modules)
+ ✓ Compiled in 3.3s (1214 modules)
+ ✓ Compiled in 630ms (1214 modules)
+ ✓ Compiled in 671ms (1214 modules)
+ ✓ Compiled in 496ms (1214 modules)
+ ✓ Compiled in 1079ms (1214 modules)
+ ✓ Compiled in 729ms (1214 modules)
+ ✓ Compiled in 2.3s (1214 modules)
+ ✓ Compiled in 435ms (1214 modules)
+ ✓ Compiled in 298ms (1214 modules)
+ ✓ Compiled in 839ms (1214 modules)
+ ✓ Compiled in 374ms (1214 modules)
+ ✓ Compiled in 258ms (1214 modules)

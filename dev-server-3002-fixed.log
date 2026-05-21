@@ -1,0 +1,31 @@
+
+> balaji-cinematic-portfolio@1.0.0 dev
+> next dev -p 3002
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3002
+
+ ✓ Starting...
+ ✓ Ready in 2.5s
+ ○ Compiling / ...
+ ✓ Compiled / in 10.1s (2413 modules)
+ GET / 200 in 10375ms
+ GET / 200 in 75ms
+ GET / 200 in 68ms
+ ✓ Compiled in 2.7s (2404 modules)
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 1053ms (2393 modules)
+ GET / 200 in 412ms
+ GET / 200 in 89ms
+ ✓ Compiled in 1432ms (2407 modules)
+ ✓ Compiled in 1786ms (2407 modules)
+ ✓ Compiled in 3.9s (2404 modules)
+ GET / 200 in 232ms
+ GET / 200 in 86ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 961ms (2407 modules)
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 2.2s (2620 modules)
+ GET /_next/static/chunks/main-app.js?v=1779323232970 500 in 7184ms
+ GET /_next/static/chunks/app-pages-internals.js 500 in 7182ms
+[?25h

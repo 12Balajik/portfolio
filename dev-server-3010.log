@@ -1,0 +1,17 @@
+
+> balaji-cinematic-portfolio@1.0.0 dev
+> next dev -p 3010
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3010
+
+ ✓ Starting...
+ ✓ Ready in 93.8s
+ ○ Compiling / ...
+ ✓ Compiled / in 12.5s (2413 modules)
+ GET / 200 in 12857ms
+ ✓ Compiled in 2.4s (1212 modules)
+ ✓ Compiled in 831ms (1212 modules)
+ ✓ Compiled in 1080ms (1212 modules)
+ ✓ Compiled in 2.6s (1212 modules)
+[?25h

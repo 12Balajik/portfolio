@@ -1,0 +1,303 @@
+ ⚠ Cross origin request detected from 127.0.0.1 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename 'C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\cache\webpack\client-development\2.pack.gz_' -> 'C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\cache\webpack\client-development\2.pack.gz'
+ ⨯ Error: Cannot find module './103.js'
+Require stack:
+- C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\webpack-runtime.js
+- C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\app\_not-found\page.js
+- C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\require.js
+- C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\load-components.js
+- C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\utils.js
+- C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\dev\hot-middleware.js
+- C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\lib\router-server.js
+- C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\lib\start-server.js
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1420:15)
+    at C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1058:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1063:22)
+    at Module._load (node:internal/modules/cjs/loader:1226:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1503:12)
+    at mod.require (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at __webpack_require__.f.require (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\webpack-runtime.js:198:28)
+    at C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\webpack-runtime.js:162:22)
+    at C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\app\_not-found\page.js:1:3497
+    at Object.<anonymous> (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\app\_not-found\page.js:1:3537)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Object..js (node:internal/modules/cjs/loader:1893:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1503:12)
+    at mod.require (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at requirePage (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\require.js:109:84)
+    at C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\load-components.js:103:84
+    at async loadComponentsImpl (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\load-components.js:103:26)
+    at async DevServer.findPageComponentsImpl (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\next-server.js:714:36)
+    at async DevServer.findPageComponents (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\dev\next-dev-server.js:577:20)
+    at async DevServer.renderErrorToResponseImpl (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\base-server.js:2090:30)
+    at async pipe.req.req (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\base-server.js:2056:30)
+    at async DevServer.pipeImpl (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\base-server.js:922:25)
+    at async C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\lib\router-server.js:374:24)
+    at async requestHandlerImpl (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\lib\router-server.js:383:13)
+    at async Server.requestListener (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\lib\start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\Users\\balaji\\Documents\\Codex\\2026-05-20\\files-mentioned-by-the-user-balaji-2\\.next\\server\\webpack-runtime.js',
+    'C:\\Users\\balaji\\Documents\\Codex\\2026-05-20\\files-mentioned-by-the-user-balaji-2\\.next\\server\\app\\_not-found\\page.js',
+    'C:\\Users\\balaji\\Documents\\Codex\\2026-05-20\\files-mentioned-by-the-user-balaji-2\\node_modules\\next\\dist\\server\\require.js',
+    'C:\\Users\\balaji\\Documents\\Codex\\2026-05-20\\files-mentioned-by-the-user-balaji-2\\node_modules\\next\\dist\\server\\load-components.js',
+    'C:\\Users\\balaji\\Documents\\Codex\\2026-05-20\\files-mentioned-by-the-user-balaji-2\\node_modules\\next\\dist\\build\\utils.js',
+    'C:\\Users\\balaji\\Documents\\Codex\\2026-05-20\\files-mentioned-by-the-user-balaji-2\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'C:\\Users\\balaji\\Documents\\Codex\\2026-05-20\\files-mentioned-by-the-user-balaji-2\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'C:\\Users\\balaji\\Documents\\Codex\\2026-05-20\\files-mentioned-by-the-user-balaji-2\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'C:\\Users\\balaji\\Documents\\Codex\\2026-05-20\\files-mentioned-by-the-user-balaji-2\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'C:\\Users\\balaji\\Documents\\Codex\\2026-05-20\\files-mentioned-by-the-user-balaji-2\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ]
+}
+ ⨯ Error: Cannot find module './103.js'
+Require stack:
+- C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\webpack-runtime.js
+- C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\app\_not-found\page.js
+- C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\require.js
+- C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\load-components.js
+- C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\utils.js
+- C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\dev\hot-middleware.js
+- C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\lib\router-server.js
+- C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\lib\start-server.js
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1420:15)
+    at C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1058:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1063:22)
+    at Module._load (node:internal/modules/cjs/loader:1226:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1503:12)
+    at mod.require (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at __webpack_require__.f.require (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\webpack-runtime.js:198:28)
+    at C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\webpack-runtime.js:162:22)
+    at C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\app\_not-found\page.js:1:3497
+    at Object.<anonymous> (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\app\_not-found\page.js:1:3537)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Object..js (node:internal/modules/cjs/loader:1893:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1503:12)
+    at mod.require (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at requirePage (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\require.js:109:84)
+    at C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\load-components.js:103:84
+    at async loadComponentsImpl (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\load-components.js:103:26)
+    at async DevServer.findPageComponentsImpl (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\next-server.js:714:36)
+    at async DevServer.findPageComponents (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\dev\next-dev-server.js:577:20)
+    at async DevServer.renderErrorToResponseImpl (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\base-server.js:2090:30)
+    at async pipe.req.req (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\base-server.js:2056:30)
+    at async DevServer.pipeImpl (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\base-server.js:922:25)
+    at async C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\lib\router-server.js:374:24)
+    at async requestHandlerImpl (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\lib\router-server.js:383:13)
+    at async Server.requestListener (C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\lib\start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\Users\\balaji\\Documents\\Codex\\2026-05-20\\files-mentioned-by-the-user-balaji-2\\.next\\server\\webpack-runtime.js',
+    'C:\\Users\\balaji\\Documents\\Codex\\2026-05-20\\files-mentioned-by-the-user-balaji-2\\.next\\server\\app\\_not-found\\page.js',
+    'C:\\Users\\balaji\\Documents\\Codex\\2026-05-20\\files-mentioned-by-the-user-balaji-2\\node_modules\\next\\dist\\server\\require.js',
+    'C:\\Users\\balaji\\Documents\\Codex\\2026-05-20\\files-mentioned-by-the-user-balaji-2\\node_modules\\next\\dist\\server\\load-components.js',
+    'C:\\Users\\balaji\\Documents\\Codex\\2026-05-20\\files-mentioned-by-the-user-balaji-2\\node_modules\\next\\dist\\build\\utils.js',
+    'C:\\Users\\balaji\\Documents\\Codex\\2026-05-20\\files-mentioned-by-the-user-balaji-2\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'C:\\Users\\balaji\\Documents\\Codex\\2026-05-20\\files-mentioned-by-the-user-balaji-2\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'C:\\Users\\balaji\\Documents\\Codex\\2026-05-20\\files-mentioned-by-the-user-balaji-2\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'C:\\Users\\balaji\\Documents\\Codex\\2026-05-20\\files-mentioned-by-the-user-balaji-2\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'C:\\Users\\balaji\\Documents\\Codex\\2026-05-20\\files-mentioned-by-the-user-balaji-2\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ]
+}
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, lstat 'C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\vendor-chunks\lenis.js'
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving './vendor-chunks/lenis' in C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server for build dependencies doesn't lead to expected result 'C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\vendor-chunks\lenis.js', but to 'Error: Can't resolve './vendor-chunks/lenis' in 'C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ./vendor-chunks/lenis (expected C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\vendor-chunks\lenis.js)
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\webpack-runtime.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\webpack-runtime.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\app\page.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\app\page.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\require.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\require.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\load-components.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\load-components.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\utils.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\utils.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\loader-runner\LoaderRunner.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\loader-runner\LoaderRunner.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\webpack\bundle5.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\webpack\bundle5.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\webpack\webpack.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\webpack\webpack.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\plugins\define-env-plugin.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\plugins\define-env-plugin.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\swc\index.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\swc\index.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js
+<w>  at resolve commonjs C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, lstat 'C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\vendor-chunks\lenis.js'
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving './vendor-chunks/motion-utils' in C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server for build dependencies doesn't lead to expected result 'C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\vendor-chunks\motion-utils.js', but to 'Error: Can't resolve './vendor-chunks/motion-utils' in 'C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ./vendor-chunks/motion-utils (expected C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\vendor-chunks\motion-utils.js)
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\webpack-runtime.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\webpack-runtime.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\app\page.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\app\page.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\require.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\require.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\load-components.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\load-components.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\utils.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\utils.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\loader-runner\LoaderRunner.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\loader-runner\LoaderRunner.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\webpack\bundle5.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\webpack\bundle5.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\webpack\webpack.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\webpack\webpack.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\plugins\define-env-plugin.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\plugins\define-env-plugin.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\swc\index.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\swc\index.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js
+<w>  at resolve commonjs C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving './vendor-chunks/lucide-react' in C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server for build dependencies doesn't lead to expected result 'C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\vendor-chunks\lucide-react.js', but to 'Error: Can't resolve './vendor-chunks/lucide-react' in 'C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ./vendor-chunks/lucide-react (expected C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\vendor-chunks\lucide-react.js)
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\webpack-runtime.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\webpack-runtime.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\app\page.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\app\page.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\require.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\require.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\load-components.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\load-components.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\utils.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\utils.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\loader-runner\LoaderRunner.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\loader-runner\LoaderRunner.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\webpack\bundle5.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\webpack\bundle5.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\webpack\webpack.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\webpack\webpack.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\plugins\define-env-plugin.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\plugins\define-env-plugin.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\swc\index.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\swc\index.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js
+<w>  at resolve commonjs C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving './vendor-chunks/motion-dom' in C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server for build dependencies doesn't lead to expected result 'C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\vendor-chunks\motion-dom.js', but to 'Error: Can't resolve './vendor-chunks/motion-dom' in 'C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ./vendor-chunks/motion-dom (expected C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\vendor-chunks\motion-dom.js)
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\webpack-runtime.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\webpack-runtime.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\app\page.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\app\page.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\require.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\require.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\load-components.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\load-components.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\utils.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\utils.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\loader-runner\LoaderRunner.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\loader-runner\LoaderRunner.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\webpack\bundle5.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\webpack\bundle5.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\webpack\webpack.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\webpack\webpack.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\plugins\define-env-plugin.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\plugins\define-env-plugin.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\swc\index.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\swc\index.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js
+<w>  at resolve commonjs C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving './vendor-chunks/lenis' in C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server for build dependencies doesn't lead to expected result 'C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\vendor-chunks\lenis.js', but to 'Error: Can't resolve './vendor-chunks/lenis' in 'C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ./vendor-chunks/lenis (expected C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\vendor-chunks\lenis.js)
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\webpack-runtime.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\webpack-runtime.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\app\page.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\app\page.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\require.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\require.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\load-components.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\load-components.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\utils.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\utils.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\loader-runner\LoaderRunner.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\loader-runner\LoaderRunner.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\webpack\bundle5.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\webpack\bundle5.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\webpack\webpack.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\webpack\webpack.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\plugins\define-env-plugin.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\plugins\define-env-plugin.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\swc\index.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\swc\index.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js
+<w>  at resolve commonjs C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving './vendor-chunks/motion-utils' in C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server for build dependencies doesn't lead to expected result 'C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\vendor-chunks\motion-utils.js', but to 'Error: Can't resolve './vendor-chunks/motion-utils' in 'C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ./vendor-chunks/motion-utils (expected C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\vendor-chunks\motion-utils.js)
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\webpack-runtime.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\webpack-runtime.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\app\page.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\.next\server\app\page.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\require.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\require.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\load-components.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\server\load-components.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\utils.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\utils.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\loader-runner\LoaderRunner.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\loader-runner\LoaderRunner.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\webpack\bundle5.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\webpack\bundle5.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\webpack\webpack.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\compiled\webpack\webpack.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\plugins\define-env-plugin.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\plugins\define-env-plugin.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\swc\index.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\swc\index.js
+<w>  at file dependencies C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js
+<w>  at file C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js
+<w>  at resolve commonjs C:\Users\balaji\Documents\Codex\2026-05-20\files-mentioned-by-the-user-balaji-2\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js

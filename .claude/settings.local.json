@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Read(//c/Users/balaji/AppData/Roaming/Claude/local-agent-mode-sessions/skills-plugin/8822ce1a-5132-4f8e-bce3-3209117af5b9/1cf4d6ab-2196-4fc5-b483-6a62ae7935c3/skills/docx/**)",
+      "Bash(python scripts/office/unpack.py \"C:\\\\Users\\\\balaji\\\\Downloads\\\\Balaji_Kommuru_UX_Designer_Resume1.docx\" \"C:\\\\Users\\\\balaji\\\\AppData\\\\Roaming\\\\Claude\\\\resume_unpacked\")",
+      "Bash(python -c \"import zipfile; z = zipfile.ZipFile\\('C:/Users/balaji/Downloads/Balaji_Kommuru_UX_Designer_Resume1.docx'\\); content = z.read\\('word/document.xml'\\).decode\\('utf-8'\\); print\\(content[:5000]\\)\")",
+      "Bash(netstat -ano)",
+      "Bash(findstr \":300\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3030)",
+      "Bash(start cmd *)",
+      "Bash(mkdir -p \"C:\\\\Users\\\\balaji\\\\Documents\\\\Codex\\\\2026-05-20\\\\files-mentioned-by-the-user-balaji-2\\\\.claude\" 2>&1; echo done)",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}
