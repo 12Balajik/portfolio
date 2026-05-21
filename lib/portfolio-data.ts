@@ -70,7 +70,7 @@ export const projects = [
     description: "Research-led redesign of authentication, onboarding, forms, and micro-interactions for a high-trust mobile banking journey.",
     metrics: ["50% DAU increase", "35% lower drop-off", "3-month launch impact"],
     stack: ["Journey Maps", "Figma", "Prototyping", "Usability Testing"],
-    figmaUrl: " https://www.figma.com/proto/OhbozTxZa5kTVgWXw0cDTT/Finance-Guru?node-id=18-371&starting-point-node-id=7%3A246&t=riU00WQl4VWPzk1A-1",
+    figmaUrl: "https://www.figma.com/proto/mbd2Yhvmw8GbhRLFz6yZir/Portfilio?node-id=184-382&p=f&t=TOjIs1ebaVRmTD9I-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1",
   },
   {
     title: "Smart Dashboard for SaaS Analytics",
