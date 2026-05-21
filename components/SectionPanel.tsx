@@ -178,36 +178,52 @@ function ProjectsPanel() {
       )}
 
       {/* ── Figma prototype fullscreen viewer ── */}
-      {figmaProject && "figmaUrl" in figmaProject && (
-        <motion.div
-          className="fixed inset-0 z-[80] flex flex-col bg-[#0a0a12]"
-          initial={{ opacity: 0 }} animate={{ opacity: 1 }}
-        >
-          {/* Header bar */}
-          <div className="flex h-14 shrink-0 items-center justify-between border-b border-white/10 bg-black/40 px-4 backdrop-blur-md">
-            <div className="flex items-center gap-3">
-              <span className="rounded-full border border-cyanx/30 bg-cyanx/10 px-3 py-1 text-xs font-bold uppercase tracking-widest text-cyanx">
-                {figmaProject.tag}
-              </span>
-              <span className="hidden text-sm font-bold text-white/80 sm:block">{figmaProject.title}</span>
+      {figmaProject && "figmaUrl" in figmaProject && (() => {
+        const rawUrl = (figmaProject as typeof projects[number] & { figmaUrl: string }).figmaUrl;
+        // Figma blocks direct proto URLs in iframes — must use the official embed wrapper
+        const embedUrl = `https://www.figma.com/embed?embed_host=share&url=${encodeURIComponent(rawUrl)}`;
+        return (
+          <motion.div
+            className="fixed inset-0 z-[80] flex flex-col bg-[#0a0a12]"
+            initial={{ opacity: 0 }} animate={{ opacity: 1 }}
+          >
+            {/* Header bar */}
+            <div className="flex h-14 shrink-0 items-center justify-between border-b border-white/10 bg-black/40 px-4 backdrop-blur-md">
+              <div className="flex items-center gap-3">
+                <span className="rounded-full border border-cyanx/30 bg-cyanx/10 px-3 py-1 text-xs font-bold uppercase tracking-widest text-cyanx">
+                  {figmaProject.tag}
+                </span>
+                <span className="hidden text-sm font-bold text-white/80 sm:block">{figmaProject.title}</span>
+              </div>
+              <div className="flex items-center gap-2">
+                {/* Fallback: open in new tab if iframe is still blocked */}
+                <a
+                  href={rawUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 rounded-full border border-cyanx/30 bg-cyanx/10 px-4 py-2 text-sm font-bold text-cyanx transition hover:bg-cyanx/20"
+                >
+                  <ExternalLink size={14} /> Open in Figma
+                </a>
+                <button
+                  onClick={() => setFigmaProject(null)}
+                  className="flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-4 py-2 text-sm font-bold text-white/80 transition hover:border-white/40 hover:bg-white/10"
+                >
+                  <X size={16} /> Close
+                </button>
+              </div>
             </div>
-            <button
-              onClick={() => setFigmaProject(null)}
-              className="flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-4 py-2 text-sm font-bold text-white/80 transition hover:border-white/40 hover:bg-white/10"
-            >
-              <X size={16} /> Close
-            </button>
-          </div>
 
-          {/* Figma iframe */}
-          <iframe
-            src={(figmaProject as typeof projects[number] & { figmaUrl: string }).figmaUrl}
-            className="h-full w-full border-none"
-            allow="fullscreen"
-            title={figmaProject.title}
-          />
-        </motion.div>
-      )}
+            {/* Figma embed iframe — uses official embed wrapper URL */}
+            <iframe
+              src={embedUrl}
+              className="h-full w-full border-none"
+              allow="fullscreen"
+              title={figmaProject.title}
+            />
+          </motion.div>
+        );
+      })()}
     </div>
   );
 }
