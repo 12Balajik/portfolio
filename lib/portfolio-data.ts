@@ -62,7 +62,7 @@ export const projects = [
     description: "A recommendation-led shopping experience with personalized product pages, behavioral analytics, and reusable components across 40+ pages.",
     metrics: ["42% engagement lift", "30% sales conversion lift", "25% UX efficiency gain"],
     stack: ["Figma", "Design Systems", "Analytics", "A/B Testing"],
-     figmaUrl: "https://www.figma.com/proto/OhbozTxZa5kTVgWXw0cDTT/Finance-Guru?node-id=18-371&starting-point-node-id=7%3A246&t=riU00WQl4VWPzk1A-1",
+    figmaUrl: "https://www.figma.com/proto/WlghE7ov2iVWDsbhX4zfT9/E-comm?node-id=7-8&starting-point-node-id=7%3A8&t=u1jlJkezTQ88jRPV-1",
   },
   {
     title: "Mobile Banking App Redesign",
